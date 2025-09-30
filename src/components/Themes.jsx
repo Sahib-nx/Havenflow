@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { 
+import {
   Copy,
   Search,
   Grid,
@@ -378,6 +378,213 @@ const Themes = () => {
       colors: ['#0A0A0A', '#1A1A1A', '#2D2D2D', '#404040', '#666666'],
       gradient: 'linear-gradient(90deg, #0A0A0A, #666666)',
       author: 'CarbonCraft'
+    },
+    // Peace & Security Collection
+    {
+      id: 45,
+      name: 'Zen Garden',
+      category: 'nature',
+      colors: ['#F5F5DC', '#E8E4C9', '#C9C5A7', '#8B8B7A', '#556B2F'],
+      gradient: 'linear-gradient(135deg, #F5F5DC, #8B8B7A)',
+      author: 'ZenMaster'
+    },
+    {
+      id: 46,
+      name: 'Morning Dew',
+      category: 'nature',
+      colors: ['#E6F4F1', '#C1E1D9', '#9FD4C5', '#78C2AD', '#4FA896'],
+      gradient: 'linear-gradient(90deg, #E6F4F1, #4FA896)',
+      author: 'DewDrops'
+    },
+    {
+      id: 47,
+      name: 'Lavender Fields',
+      category: 'warm',
+      colors: ['#E6E6FA', '#D8BFD8', '#DDA0DD', '#C8A2C8', '#B19CD9'],
+      gradient: 'linear-gradient(120deg, #E6E6FA, #B19CD9)',
+      author: 'LavenderLove'
+    },
+    {
+      id: 48,
+      name: 'Soft Horizon',
+      category: 'cool',
+      colors: ['#FFE4E1', '#FFC3C0', '#FFB3BA', '#E8C1D5', '#D4A5D6'],
+      gradient: 'linear-gradient(180deg, #FFE4E1, #D4A5D6)',
+      author: 'HorizonSeeker'
+    },
+    {
+      id: 49,
+      name: 'Moonstone Glow',
+      category: 'monochrome',
+      colors: ['#F8F8FF', '#E6E6FA', '#D3D3E7', '#C0C0D4', '#9999B8'],
+      gradient: 'radial-gradient(circle, #F8F8FF, #9999B8)',
+      author: 'MoonstoneArt'
+    },
+    {
+      id: 50,
+      name: 'Peaceful Valley',
+      category: 'nature',
+      colors: ['#B8D4BA', '#9BC49E', '#7FB282', '#62A066', '#468E4A'],
+      gradient: 'linear-gradient(135deg, #B8D4BA, #468E4A)',
+      author: 'ValleyViews'
+    },
+    {
+      id: 51,
+      name: 'Silk Whisper',
+      category: 'warm',
+      colors: ['#FFF5EE', '#FFE4E1', '#FFD7C7', '#FFC9B4', '#FFBAA0'],
+      gradient: 'linear-gradient(90deg, #FFF5EE, #FFBAA0)',
+      author: 'SilkTouch'
+    },
+    {
+      id: 52,
+      name: 'Tranquil Bay',
+      category: 'cool',
+      colors: ['#E0F2F7', '#B2D8E8', '#87CEEB', '#6BB6D6', '#4F9DBD'],
+      gradient: 'linear-gradient(180deg, #E0F2F7, #4F9DBD)',
+      author: 'BayBreeze'
+    },
+
+    // Additional Warm Collection
+    {
+      id: 53,
+      name: 'Golden Hour',
+      category: 'warm',
+      colors: ['#FFF8DC', '#FFE4B5', '#FFD89B', '#FFC870', '#FFB347'],
+      gradient: 'linear-gradient(45deg, #FFF8DC, #FFB347)',
+      author: 'GoldenMoments'
+    },
+    {
+      id: 54,
+      name: 'Desert Rose',
+      category: 'warm',
+      colors: ['#F4E3D7', '#E8C4B8', '#DBA599', '#CE867A', '#C1675B'],
+      gradient: 'linear-gradient(135deg, #F4E3D7, #C1675B)',
+      author: 'DesertBloom'
+    },
+    {
+      id: 55,
+      name: 'Autumn Whisper',
+      category: 'warm',
+      colors: ['#F5E6D3', '#E8C7A3', '#DBA773', '#CE8843', '#C16913'],
+      gradient: 'linear-gradient(120deg, #F5E6D3, #C16913)',
+      author: 'AutumnLeaf'
+    },
+
+    // Additional Cool Collection
+    {
+      id: 56,
+      name: 'Ice Crystal',
+      category: 'cool',
+      colors: ['#F0F8FF', '#E0F4FF', '#C8E6FF', '#B0D9FF', '#98CBFF'],
+      gradient: 'linear-gradient(180deg, #F0F8FF, #98CBFF)',
+      author: 'FrostDesign'
+    },
+    {
+      id: 57,
+      name: 'Misty Mountain',
+      category: 'cool',
+      colors: ['#E6F0F5', '#C5D9E3', '#A4C2D1', '#83ABBF', '#6294AD'],
+      gradient: 'linear-gradient(135deg, #E6F0F5, #6294AD)',
+      author: 'MountainMist'
+    },
+    {
+      id: 58,
+      name: 'Sapphire Depths',
+      category: 'cool',
+      colors: ['#E6F3FF', '#C2E0FF', '#9BCEFF', '#75BBFF', '#4EA8FF'],
+      gradient: 'linear-gradient(90deg, #E6F3FF, #4EA8FF)',
+      author: 'SapphireStudio'
+    },
+
+    // Additional Energy Collection
+    {
+      id: 59,
+      name: 'Solar Flare',
+      category: 'energy',
+      colors: ['#FF4500', '#FF6B00', '#FF9100', '#FFB700', '#FFDD00'],
+      gradient: 'radial-gradient(circle, #FF4500, #FFDD00)',
+      author: 'SolarPower'
+    },
+    {
+      id: 60,
+      name: 'Plasma Wave',
+      category: 'energy',
+      colors: ['#9D00FF', '#C100FF', '#E500FF', '#FF00DC', '#FF00A0'],
+      gradient: 'linear-gradient(45deg, #9D00FF, #FF00A0)',
+      author: 'PlasmaLab'
+    },
+
+    // Additional Motivation Collection
+    {
+      id: 61,
+      name: 'Rise and Shine',
+      category: 'motivation',
+      colors: ['#FDB44B', '#F7931E', '#E67E22', '#D35400', '#CA6F1E'],
+      gradient: 'linear-gradient(90deg, #FDB44B, #CA6F1E)',
+      author: 'MorningMotivation'
+    },
+    {
+      id: 62,
+      name: 'Goal Getter',
+      category: 'motivation',
+      colors: ['#00D9FF', '#00B8D4', '#0097A7', '#00796B', '#005F56'],
+      gradient: 'linear-gradient(135deg, #00D9FF, #005F56)',
+      author: 'GoalCrusher'
+    },
+
+    // Additional Otherworld Collection
+    {
+      id: 63,
+      name: 'Nebula Dreams',
+      category: 'otherworld',
+      colors: ['#1A0033', '#330066', '#4D0099', '#6600CC', '#7F00FF'],
+      gradient: 'radial-gradient(circle, #1A0033, #7F00FF)',
+      author: 'NebulaNomad'
+    },
+    {
+      id: 64,
+      name: 'Celestial Harmony',
+      category: 'otherworld',
+      colors: ['#0F2027', '#203A43', '#2C5364', '#406882', '#1C7C9F'],
+      gradient: 'linear-gradient(180deg, #0F2027, #1C7C9F)',
+      author: 'CelestialArt'
+    },
+
+    // Additional Bright Collection
+    {
+      id: 65,
+      name: 'Tropical Paradise',
+      category: 'bright',
+      colors: ['#FF6B9D', '#FFA07A', '#FFD700', '#98FB98', '#87CEEB'],
+      gradient: 'linear-gradient(120deg, #FF6B9D, #87CEEB)',
+      author: 'ParadiseFound'
+    },
+    {
+      id: 66,
+      name: 'Candy Pop',
+      category: 'bright',
+      colors: ['#FF69B4', '#FF1493', '#FF6EC7', '#FFB6C1', '#FFC0CB'],
+      gradient: 'linear-gradient(45deg, #FF1493, #FFC0CB)',
+      author: 'CandyShop'
+    },
+
+    // Additional Monochrome Collection
+    {
+      id: 67,
+      name: 'Platinum Elegance',
+      category: 'monochrome',
+      colors: ['#F5F5F5', '#E0E0E0', '#BDBDBD', '#9E9E9E', '#757575'],
+      gradient: 'linear-gradient(135deg, #F5F5F5, #757575)',
+      author: 'PlatinumDesign'
+    },
+    {
+      id: 68,
+      name: 'Midnight Shadow',
+      category: 'monochrome',
+      colors: ['#121212', '#1E1E1E', '#2C2C2C', '#3A3A3A', '#4F4F4F'],
+      gradient: 'linear-gradient(90deg, #121212, #4F4F4F)',
+      author: 'ShadowCraft'
     }
   ];
 
@@ -385,7 +592,7 @@ const Themes = () => {
 
   const filteredThemes = themes.filter(theme => {
     const matchesSearch = theme.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                         theme.author.toLowerCase().includes(searchTerm.toLowerCase());
+      theme.author.toLowerCase().includes(searchTerm.toLowerCase());
     const matchesCategory = selectedCategory === 'all' || theme.category === selectedCategory;
     return matchesSearch && matchesCategory;
   });
@@ -406,7 +613,7 @@ const Themes = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 py-8">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 py-8 pt-25">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mb-8 text-center">
@@ -449,17 +656,15 @@ const Themes = () => {
             <div className="flex items-center space-x-2 bg-white rounded-xl p-1 border border-gray-200 shadow-sm">
               <button
                 onClick={() => setViewMode('grid')}
-                className={`p-2 rounded-lg transition-all duration-200 ${
-                  viewMode === 'grid' ? 'bg-violet-100 text-violet-600 shadow-sm' : 'text-gray-400 hover:text-gray-600'
-                }`}
+                className={`p-2 rounded-lg transition-all duration-200 ${viewMode === 'grid' ? 'bg-violet-100 text-violet-600 shadow-sm' : 'text-gray-400 hover:text-gray-600'
+                  }`}
               >
                 <Grid className="w-5 h-5" />
               </button>
               <button
                 onClick={() => setViewMode('list')}
-                className={`p-2 rounded-lg transition-all duration-200 ${
-                  viewMode === 'list' ? 'bg-violet-100 text-violet-600 shadow-sm' : 'text-gray-400 hover:text-gray-600'
-                }`}
+                className={`p-2 rounded-lg transition-all duration-200 ${viewMode === 'list' ? 'bg-violet-100 text-violet-600 shadow-sm' : 'text-gray-400 hover:text-gray-600'
+                  }`}
               >
                 <List className="w-5 h-5" />
               </button>
@@ -468,33 +673,29 @@ const Themes = () => {
         </div>
 
         {/* Themes Grid/List */}
-        <div className={`grid gap-6 ${
-          viewMode === 'grid' 
-            ? 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4' 
-            : 'grid-cols-1'
-        }`}>
+        <div className={`grid gap-6 ${viewMode === 'grid'
+          ? 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4'
+          : 'grid-cols-1'
+          }`}>
           {filteredThemes.map((theme) => (
             <div
               key={theme.id}
               className="group cursor-pointer transform transition-all duration-300 hover:scale-105"
             >
-              <div className={`bg-white rounded-2xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-300 border border-gray-100 ${
-                viewMode === 'list' ? 'flex' : ''
-              }`}>
-                <div 
-                  className={`relative ${
-                    viewMode === 'list' ? 'w-48 h-32' : 'h-40'
-                  }`}
+              <div className={`bg-white rounded-2xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-300 border border-gray-100 ${viewMode === 'list' ? 'flex' : ''
+                }`}>
+                <div
+                  className={`relative ${viewMode === 'list' ? 'w-48 h-32' : 'h-40'
+                    }`}
                   style={{ background: theme.gradient }}
                 >
                   {/* Copy All Colors Button */}
-                  <button 
+                  <button
                     onClick={() => copyAllColors(theme.colors, theme.id)}
-                    className={`absolute top-3 right-3 w-9 h-9 backdrop-blur-sm rounded-full flex items-center justify-center transition-all duration-200 opacity-0 group-hover:opacity-100 ${
-                      copiedItem === `theme-${theme.id}` 
-                        ? 'bg-green-500/90 shadow-lg' 
-                        : 'bg-white/20 hover:bg-white/30'
-                    }`}
+                    className={`absolute top-3 right-3 w-9 h-9 backdrop-blur-sm rounded-full flex items-center justify-center transition-all duration-200 opacity-100 ${copiedItem === `theme-${theme.id}`
+                      ? 'bg-green-500/90 shadow-lg'
+                      : 'bg-white/20 hover:bg-white/30'
+                      }`}
                     title={copiedItem === `theme-${theme.id}` ? "Copied!" : "Copy all colors"}
                   >
                     {copiedItem === `theme-${theme.id}` ? (
@@ -504,27 +705,26 @@ const Themes = () => {
                     )}
                   </button>
                 </div>
-                
+
                 <div className="p-5 flex-1">
                   <div className="flex items-start justify-between mb-4">
                     <div>
                       <h3 className="text-lg font-bold text-gray-900 mb-1">{theme.name}</h3>
                       <p className="text-sm text-gray-500">by {theme.author}</p>
                     </div>
-                    <span className={`px-3 py-1 text-xs font-medium rounded-full ${
-                      theme.category === 'energy' ? 'bg-yellow-100 text-yellow-700' :
+                    <span className={`px-3 py-1 text-xs font-medium rounded-full ${theme.category === 'energy' ? 'bg-yellow-100 text-yellow-700' :
                       theme.category === 'motivation' ? 'bg-red-100 text-red-700' :
-                      theme.category === 'otherworld' ? 'bg-purple-100 text-purple-700' :
-                      theme.category === 'warm' ? 'bg-orange-100 text-orange-700' :
-                      theme.category === 'cool' ? 'bg-blue-100 text-blue-700' :
-                      theme.category === 'bright' ? 'bg-pink-100 text-pink-700' :
-                      theme.category === 'monochrome' ? 'bg-gray-100 text-gray-700' :
-                      'bg-green-100 text-green-700'
-                    }`}>
+                        theme.category === 'otherworld' ? 'bg-purple-100 text-purple-700' :
+                          theme.category === 'warm' ? 'bg-orange-100 text-orange-700' :
+                            theme.category === 'cool' ? 'bg-blue-100 text-blue-700' :
+                              theme.category === 'bright' ? 'bg-pink-100 text-pink-700' :
+                                theme.category === 'monochrome' ? 'bg-gray-100 text-gray-700' :
+                                  'bg-green-100 text-green-700'
+                      }`}>
                       {theme.category}
                     </span>
                   </div>
-                  
+
                   <div className="flex space-x-2">
                     {theme.colors.map((color, i) => (
                       <div
@@ -532,11 +732,10 @@ const Themes = () => {
                         className="relative group/color"
                       >
                         <button
-                          className={`w-10 h-10 rounded-full border-2 cursor-pointer transition-all duration-200 hover:scale-125 shadow-sm ${
-                            copiedItem === `color-${theme.id}-${i}` 
-                              ? 'border-green-400 bg-green-50 shadow-green-200' 
-                              : 'border-gray-200 hover:border-gray-300'
-                          }`}
+                          className={`w-10 h-10 rounded-full border-2 cursor-pointer transition-all duration-200 hover:scale-125 shadow-sm ${copiedItem === `color-${theme.id}-${i}`
+                            ? 'border-green-400 bg-green-50 shadow-green-200'
+                            : 'border-gray-200 hover:border-gray-300'
+                            }`}
                           style={{ backgroundColor: copiedItem === `color-${theme.id}-${i}` ? '#10b981' : color }}
                           onClick={() => copyToClipboard(color, `color-${theme.id}-${i}`)}
                         >
@@ -544,13 +743,12 @@ const Themes = () => {
                             <Check className="w-5 h-5 text-white mx-auto drop-shadow-lg" />
                           )}
                         </button>
-                        
+
                         {/* Hover tooltip */}
-                        <div className={`absolute -top-8 left-1/2 transform -translate-x-1/2 text-xs px-2 py-1 rounded transition-opacity duration-200 pointer-events-none whitespace-nowrap z-10 ${
-                          copiedItem === `color-${theme.id}-${i}` 
-                            ? 'bg-green-600 text-white opacity-100' 
-                            : 'bg-gray-800 text-white opacity-0 group-hover/color:opacity-100'
-                        }`}>
+                        <div className={`absolute -top-8 left-1/2 transform -translate-x-1/2 text-xs px-2 py-1 rounded transition-opacity duration-200 pointer-events-none whitespace-nowrap z-10 ${copiedItem === `color-${theme.id}-${i}`
+                          ? 'bg-green-600 text-white opacity-100'
+                          : 'bg-gray-800 text-white opacity-0 group-hover/color:opacity-100'
+                          }`}>
                           {copiedItem === `color-${theme.id}-${i}` ? 'Copied!' : color}
                         </div>
                       </div>
